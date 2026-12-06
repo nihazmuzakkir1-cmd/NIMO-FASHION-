@@ -1,0 +1,23 @@
+{
+  "name": "NIMO FASHION",
+  "short_name": "NIMO FASHION",
+  "description": "Modern fashion shopping platform with curated apparel, footwear, reels, membership cards, and verified UPI checkout.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NimoFashion" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/nimo_blue</item>
+        <item name="colorPrimaryDark">@color/nimo_blue_dark</item>
+        <item name="colorSecondary">@color/nimo_yellow</item>
+        <item name="android:statusBarColor">@color/nimo_blue</item>
+        <item name="android:navigationBarColor">@color/nimo_white</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/nimo_white</item>
+    </style>
+
+    <style name="Theme.NimoFashion.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/nimo_black</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.NimoFashion</item>
+    </style>
+</resources>

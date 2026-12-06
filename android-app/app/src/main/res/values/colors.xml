@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nimo_black">#111111</color>
+    <color name="nimo_yellow">#FACC15</color>
+    <color name="nimo_blue">#2874F0</color>
+    <color name="nimo_blue_dark">#1E5BC6</color>
+    <color name="nimo_white">#FFFFFF</color>
+    <color name="nimo_surface">#F1F3F6</color>
+    <color name="nimo_text_secondary">#4B5563</color>
+</resources>

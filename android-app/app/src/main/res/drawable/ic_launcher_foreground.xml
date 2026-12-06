@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Gold rounded emblem border matching NimoLogo -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FACC15"
+        android:strokeWidth="2.4"
+        android:pathData="M34,24 L74,24 Q84,24 84,34 L84,74 Q84,84 74,84 L34,84 Q24,84 24,74 L24,34 Q24,24 34,24 Z" />
+
+    <!-- Bold white N I M O wordmark -->
+    <!-- N -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,37 H33 L36.5,45.8 V37 H39.2 V51 H36.2 L32.7,42.2 V51 H30 Z" />
+    <!-- I -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42.2,37 H45.2 V51 H42.2 Z" />
+    <!-- M -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48.2,37 H51.2 L54.6,45.4 L58,37 H61 V51 H58.2 V42.2 L55.4,49 H53.8 L51,42.2 V51 H48.2 Z" />
+    <!-- O -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M64,41.5 C64,38.4 66.4,36.8 70.5,36.8 C74.6,36.8 77,38.4 77,41.5 V46.5 C77,49.6 74.6,51.2 70.5,51.2 C66.4,51.2 64,49.6 64,46.5 Z M67,41.8 V46.2 C67,47.8 68.3,48.6 70.5,48.6 C72.7,48.6 74,47.8 74,46.2 V41.8 C74,40.2 72.7,39.4 70.5,39.4 C68.3,39.4 67,40.2 67,41.8 Z" />
+
+    <!-- Gold FASHION pill badge -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M32.5,56 H75.5 A2.5,2.5 0 0 1 78,58.5 V65.5 A2.5,2.5 0 0 1 75.5,68 H32.5 A2.5,2.5 0 0 1 30,65.5 V58.5 A2.5,2.5 0 0 1 32.5,56 Z" />
+
+    <!-- Dark FASHION lettering inside gold badge -->
+    <!-- F -->
+    <path
+        android:fillColor="#111111"
+        android:pathData="M37,59 H40.5 V60.2 H38.2 V61.5 H40.1 V62.6 H38.2 V65 H37 Z" />
+    <!-- A -->
+    <path
+        android:fillColor="#111111"
+        android:fillType="evenOdd"
+        android:pathData="M42,65 L43.5,59 H44.7 L46.2,65 H45 L44.6,63.5 H43.6 L43.2,65 Z M43.8,62.4 H44.4 L44.1,60.7 Z" />
+    <!-- S -->
+    <path
+        android:fillColor="#111111"
+        android:pathData="M47.7,63.6 L48.8,63.4 C48.9,63.9 49.2,64.1 49.6,64.1 C50,64.1 50.2,63.9 50.2,63.6 C50.2,63.2 49.9,63 49.2,62.7 C48.3,62.4 47.8,61.9 47.8,61 C47.8,59.7 48.6,59 49.6,59 C50.5,59 51.1,59.5 51.2,60.4 L50.1,60.6 C50,60.2 49.8,60 49.5,60 C49.1,60 48.9,60.2 48.9,60.5 C48.9,60.9 49.2,61.1 49.9,61.4 C50.8,61.7 51.3,62.2 51.3,63.2 C51.3,64.4 50.6,65 49.6,65 C48.5,65 47.8,64.5 47.7,63.6 Z" />
+    <!-- H -->
+    <path
+        android:fillColor="#111111"
+        android:pathData="M52.8,59 H54 V61.4 H55.6 V59 H56.8 V65 H55.6 V62.5 H54 V65 H52.8 Z" />
+    <!-- I -->
+    <path
+        android:fillColor="#111111"
+        android:pathData="M58.4,59 H59.6 V65 H58.4 Z" />
+    <!-- O -->
+    <path
+        android:fillColor="#111111"
+        android:fillType="evenOdd"
+        android:pathData="M61.2,62 C61.2,60.1 62.1,59 63.3,59 C64.5,59 65.4,60.1 65.4,62 C65.4,63.9 64.5,65 63.3,65 C62.1,65 61.2,63.9 61.2,62 Z M62.4,62 C62.4,63.3 62.8,64 63.3,64 C63.8,64 64.2,63.3 64.2,62 C64.2,60.7 63.8,60 63.3,60 C62.8,60 62.4,60.7 62.4,62 Z" />
+    <!-- N -->
+    <path
+        android:fillColor="#111111"
+        android:pathData="M67,59 H68.1 L69.8,62.8 V59 H71 V65 H69.9 L68.2,61.2 V65 H67 Z" />
+</vector>

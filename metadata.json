@@ -1,0 +1,6 @@
+{
+  "name": "NIMO FASHION",
+  "description": "Contemporary fashion e-commerce platform for shirts, t-shirts, jeans, pants, shoes, and accessories with membership rewards, lookbook reels, and full order management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
